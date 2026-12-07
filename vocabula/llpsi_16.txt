@@ -1,73 +1,73 @@
 ﻿# Lingua Latina Per Se Illustrata - Capitulum 16
 # by Hans H. Ørberg, ISBN 1585102385
-# Version 1.0
-# by Paul Denisowski (paul@denisowski.org)
-nāvis, -is, f. : ship
-portus, -ūs, m. : harbor
-locus, -ī, m. : place
-ōra, -ae, f.  : border, coast
-merx, -rcis, f. : commodity, (pl) goods
-nauta, -ae, m. : sailor
-ventus, -ī, m. : wind
-tempestās, -ātis, f. : storm
-flūctus, -ūs, m. : wave
-vēlum, -ī, n. : sail
-puppis, -is, f. : stern, poop
-gubernātor, -ōris, m. : steersman
-oriēns, -entis, m. : east
-occidēns, -entis, m. : west
-septentriōnēs, -um, mpl. : north
-altum, -ī, n. : the open sea
-tonitrus, -ūs, m. : thunder
-fulgur, -uris, n. : flash of lightning
-situs, -a, -um : situated
-superus, -a, -um : upper
-īnferus, -a, -um : lower
-maritimus, -a, -um : sea-, coastal
-tranquillus, -a, -um : calm, still
-turbidus, a, -um : agitated, stormy
-contrārius, -a, -um : opposite, contrary
-serēnus, -a, -um : clear, cloudless
-āter, -tra, -trum : black, dark
-interesse : be between
-appellāre : call, address
-nāvigāre : sail
-īnfluere : flow into
-opperīrī, -ertum : wait (for), await
-flāre : blow
-turbāre : stir up, agitate
-implēre, -ēvisse, -ētum : fill, complete
-ēgredī, -ior, -gressum : go out
-gubernāre : steer, govern
-orīrī, ortum : rise, appear
-occidere, -disse : fall, sink, set
-cōnscendere, -disse : mount, board
-proficīscī, -fectum : set out, depart
-sequī, secūtum : follow
-cernere, crēvisse : discern, perceive
-laetārī : rejoice, be glad
-verērī : fear
-intuērī : look at, watch
-lābī, lāpsum : slip, drop, fall
-complectī, -exum : embrace
-cōnsōlārī : comfort, console
-loquī, locūtum : speak, talk
-invocāre : call upon, invoke
-iactāre : throw, toss about
-haurīre, -sisse, -stum : draw (water), bail
-servāre : preserve, save
-cōnārī : attempt, try
-fierī, factum, esse : be made, be done, become, happen
-fit : it happens, it becomes
-fiunt : they happen, they become
-paulum : a little, little
-semper : always
-simul : together, at the same time
-vix : hardly
-praetereā : besides
-iterum : again, a second time
-sīve : or, or if
-vērō : really, however, but
-propter : because of
-dēpōnens : deponent
+# Version 1.5
+# Original list by Paul Denisowski
+nāvis, -is, f. : ship : XVI
+portus, -ūs, m. : harbor : XVI
+locus, -ī, m. : place : XVI
+ōra, -ae, f.  : border, coast : XVI
+merx, -rcis, f. : commodity, (pl) goods : XVI
+nauta, -ae, m. : sailor : XVI
+ventus, -ī, m. : wind : XVI
+tempestās, -ātis, f. : storm : XVI
+flūctus, -ūs, m. : wave : XVI
+vēlum, -ī, n. : sail : XVI
+puppis, -is, f. : stern, poop : XVI
+gubernātor, -ōris, m. : steersman : XVI
+oriēns, -entis, m. : east : XVI
+occidēns, -entis, m. : west : XVI
+septentriōnēs, -um, mpl. : north : XVI
+altum, -ī, n. : the open sea : XVI
+tonitrus, -ūs, m. : thunder : XVI
+fulgur, -uris, n. : flash of lightning : XVI
+situs, -a, -um : situated : XVI
+superus, -a, -um : upper : XVI
+īnferus, -a, -um : lower : XVI
+maritimus, -a, -um : sea-, coastal : XVI
+tranquillus, -a, -um : calm, still : XVI
+turbidus, -a, -um : agitated, stormy : XVI
+contrārius, -a, -um : opposite, contrary : XVI
+serēnus, -a, -um : clear, cloudless : XVI
+āter, -tra, -trum : black, dark : XVI
+intersum, interesse, interfuī, - : be between : XVI
+appellō, appellāre, appellāvī, appellātum : call, address : XVI
+nāvigō, nāvigāre, nāvigāvī, nāvigātum : sail : XVI
+īnfluō, īnfluere, īnflūxī, īnflūxum : flow into : XVI
+opperior, opperīrī, oppertus sum : wait (for), await : XVI
+flō, flāre, flāvī, flātum : blow : XVI
+turbō, turbāre, turbāvī, turbātum : stir up, agitate : XVI
+impleō, implēre, implēvī, implētum : fill, complete : XVI
+ēgredior, ēgredī, ēgressus sum : go out : XVI
+gubernō, gubernāre, gubernāvī, gubernātum : steer, govern : XVI
+orior, orīrī, ortus sum : rise, appear : XVI
+occidō, occidere, occidī, occāsum : fall, sink, set : XVI
+cōnscendō, cōnscendere, cōnscendī, cōnscēnsum : mount, board : XVI
+proficīscor, proficīscī, profectus sum : set out, depart : XVI
+sequor, sequī, secūtus sum : follow : XVI
+cernō, cernere, crēvī, crētum : discern, perceive : XVI
+laetor, laetārī, laetātus sum : rejoice, be glad : XVI
+vereor, verērī, veritus sum : fear : XVI
+intueor, intuērī, intuitus sum : look at, watch : XVI
+lābor, lābī, lāpsus sum : slip, drop, fall : XVI
+complector, complectī, complexus sum : embrace : XVI
+cōnsōlor, cōnsōlārī, cōnsōlātus sum : comfort, console : XVI
+loquor, loquī, locūtus sum : speak, talk : XVI
+invocō, invocāre, invocāvī, invocātum : call upon, invoke : XVI
+iactō, iactāre, iactāvī, iactātum : throw, toss about : XVI
+hauriō, haurīre, hausī, haustum : draw (water), bail : XVI
+servō, servāre, servāvī, servātum : preserve, save : XVI
+cōnor, cōnārī, cōnātus sum : attempt, try : XVI
+fīō, fierī, factus sum : be made, be done, become, happen : XVI
+fit : it happens, it becomes : XVI
+fīunt : they happen, they become : XVI
+paulum : a little, little : XVI
+semper : always : XVI
+simul : together, at the same time : XVI
+vix : hardly : XVI
+praetereā : besides : XVI
+iterum : again, a second time : XVI
+sīve : or, or if : XVI
+vērō : really, however, but : XVI
+propter : because of : XVI
+dēpōnēns : deponent : XVI
 # end
