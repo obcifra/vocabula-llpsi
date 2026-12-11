@@ -1,65 +1,65 @@
 ﻿# Lingua Latina Per Se Illustrata - Capitulum 17
 # by Hans H. Ørberg, ISBN 1585102385
-# Version 1.0 
-# by Paul Denisowski (paul@denisowski.org)
-respōnsum, -ī, n. : answer
-as, assis, m. : as (copper coin)
-dēnārius, -ī, m. : denarius (silver coin)
-doctus, -a, -um : learned, skilled
-indoctus, -a, -um : ignorant
-piger, -gra, -grum : lazy
-prūdēns, -entis : prudent, clever
-industrius, -a, -um : industrious
-rēctus, -a, -um : straight, correct
-prāvus, -a, -um : faulty, wrong
-facilis, -e : easy
-difficilis, -e : difficult, hard
-absēns, -entis : absent
-certus, -a, -um : certain, sure
-incertus, -a, -um : uncertain
-largus, -a, -um : generous
-centēsimus, -a, -um : hundredth
-trēdecim : thirteen
-quattuordecim : fourteen
-quīndecim : fifteen
-sēdecim : sixteen
-septendecim : seventeen
-duodēvīgintī : eighteen
-ūndēvīgintī : nineteen
-quadrāgintā : forty
-quīnquāgintā : fifty
-septuāgintā : seventy
-quadringentī, -ae, -a : four hundred
-quīngentī, -ae, -a : five hundred
-sescentī, -ae, -a : six hundred
-septingentī, -ae, -a : seven hundred
-octingentī, -ae, -a : eight hundred
-nōngentī, -ae, -a : nine hundred
-discere didicisse : learn
-docēre, -uisse, doctum : teach, instruct
-scīre : know
-nescīre : not know
-tollere, sustulisse, sublātum : raise, lift, pick up, remove, take away
-interpellāre : interrupt
-laudāre : praise
-cōgitāre : think
-reprehendere : blame, censure
-prōmere, prōmpsisse, prōmptum : take out
-oportēre  : be right, should
-computāre : calculate, reckon
-repōnere : put back
-largīrī : give generously
-dēmōnstrāre : point out, show
-partīrī : share, divide
-quisque, quaeque, quodque : each
-tot : so many
-postrēmō : finally
-rēctē : correctly, properly, well
-prāvē : incorrectly, wrongly
-aequē : equally
-ūsque : up (to), all the time
-numquam : never
-saepe : often
-quamquam : although
-quārē : why
+# Version 1.5
+# Original list by Paul Denisowski
+respōnsum, -ī, n. : answer : XVII
+as, assis, m. : as (copper coin) : XVII
+dēnārius, -ī, m. : denarius (silver coin) : XVII
+doctus, -a, -um : learned, skilled : XVII
+indoctus, -a, -um : ignorant, unskilled : XVII
+piger, -gra, -grum : lazy : XVII
+prūdēns, -entis : prudent, clever : XVII
+industrius, -a, -um : industrious, diligent : XVII
+rēctus, -a, -um : straight, correct : XVII
+prāvus, -a, -um : faulty, wrong : XVII
+facilis, -e : easy : XVII
+difficilis, -e : difficult, hard : XVII
+absēns, -entis : absent : XVII
+certus, -a, -um : certain, sure : XVII
+incertus, -a, -um : uncertain : XVII
+largus, -a, -um : generous : XVII
+centēsimus, -a, -um : hundredth : XVII
+trēdecim : thirteen : XVII
+quattuordecim : fourteen : XVII
+quīndecim : fifteen : XVII
+sēdecim : sixteen : XVII
+septendecim : seventeen : XVII
+duodēvīgintī : eighteen : XVII
+ūndēvīgintī : nineteen : XVII
+quadrāgintā : forty : XVII
+quīnquāgintā : fifty : XVII
+septuāgintā : seventy : XVII
+quadringentī, -ae, -a : four hundred : XVII
+quīngentī, -ae, -a : five hundred : XVII
+sescentī, -ae, -a : six hundred : XVII
+septingentī, -ae, -a : seven hundred : XVII
+octingentī, -ae, -a : eight hundred : XVII
+nōngentī, -ae, -a : nine hundred : XVII
+discō, discere, didicī, - : learn : XVII
+doceō, docēre, docuī, doctum : teach, instruct : XVII
+sciō, scīre, scīvī, scītum : know : XVII
+nesciō, nescīre, nescīvī, nescītum : not know : XVII
+tollō, tollere, sustulī, sublātum : raise, lift, pick up, remove, take away : XVII
+interpellō, interpellāre, interpellāvī, interpellātum : interrupt : XVII
+laudō, laudāre, laudāvī, laudātum : praise : XVII
+cōgitō, cōgitāre, cōgitāvī, cōgitātum : think : XVII
+reprehendō, reprehendere, reprehendī, reprehēnsum : blame, censure : XVII
+prōmō, prōmere, prōmpsī, prōmptum : take out : XVII
+oportet, oportēre, oportuit, - : it is right, (one) should, ought : XVII
+computō, computāre, computāvī, computātum : calculate, reckon : XVII
+repōnō, repōnere, reposuī, repositum : put back : XVII
+largior, largīrī, largītus sum : give generously : XVII
+dēmōnstrō, dēmōnstrāre, dēmōnstrāvī, dēmōnstrātum : point out, show : XVII
+partior, partīrī, partītus sum : share, divide : XVII
+quisque, quaeque, quodque : each : XVII
+tot : so many : XVII
+postrēmō : finally : XVII
+rēctē : correctly, properly, well : XVII
+prāvē : incorrectly, wrongly : XVII
+aequē : equally : XVII
+ūsque : all the way, up (to), continuously : XVII
+numquam : never : XVII
+saepe : often : XVII
+quamquam : although : XVII
+quārē : why : XVII
 # end
