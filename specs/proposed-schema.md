@@ -18,12 +18,14 @@ One YAML file per unit (chapter or lesson), checked against a JSON Schema.
 
 ```yaml
 # vocabula/llpsi/16.yaml
+schema_version: "1.0"
 source: llpsi
 unit: 16
-title: Lingua Latina Per Se Illustrata - Capitulum 16
-citation: by Hans H. Ørberg, ISBN 1585102385
-version: "1.5"
-credit: Original list by Paul Denisowski
+description: Lingua Latina Per Se Illustrata - Capitulum 16
+citations:
+  - by Hans H. Ørberg, ISBN 1585102385
+  - Original list by Paul Denisowski
+tags: [familia-romana]
 entries:
   - pos: noun
     forms: [portus, -ūs]
@@ -33,6 +35,7 @@ entries:
     forms: [septentriōnēs, -um]
     gender: mpl
     meanings: [north]
+    tags: [directions]
   - pos: adjective
     forms: [āter, -tra, -trum]
     meanings: [black, dark]
@@ -50,9 +53,12 @@ entries:
 ### File-level fields
 | Field | Meaning |
 |---|---|
+| `schema_version` | Version of this schema the file follows. Comes first in the file, by convention. It replaces the old per-list version (1.0 / 1.5); whether an entry still needs revising is tracked by `needs_review`. |
 | `source` | Source folder name, e.g. `llpsi`. |
 | `unit` | Chapter or lesson number (integer). |
-| `title`, `citation`, `version`, `credit` | Header lines of the generated `.txt`. |
+| `description` | Describes the unit, e.g. `Lingua Latina Per Se Illustrata - Capitulum 16`. |
+| `citations` | List of citation lines, each printed as written: the work, its author, the authors of the list, and so on. |
+| `tags` | Optional. Tags for every entry in the file: section, subsection, theme, and so on. |
 | `entries` | Entries in display order. |
 
 ### Entry fields
@@ -65,12 +71,13 @@ entries:
 | `homograph` | no | Integer to tell apart entries that would otherwise share a matching key (see below). |
 | `unit` | no | Overrides the file's `unit` for this entry. Not needed by the current LLPSI data. |
 | `ref` | no | ID in an outside dictionary (Wiktionary, LiLa) to help with hard matches. |
+| `tags` | no | Tags for this entry, added to the file's `tags`: theme, subsection, and so on. |
 | `needs_review` | no | `true` for entries imported from unrevised lists. |
 
 ## Generating the `.txt`
 | `.txt` part | How it's built from the data |
 |---|---|
-| Header | Each file-level field becomes one `# ...` line, in a fixed order. `# end` goes last. |
+| Header | `# {description}`, then `# {citation}` for each citation in order, then `# Schema version {schema_version}`. `# end` goes last. |
 | Headword | `forms` joined with `, `. If `gender` is set, `, {gender}.` is added. |
 | Meanings | `meanings` joined with `, `. Each item is copied as is. |
 | Chapter | `unit` converted to Roman numerals (a fixed calculation, not a guess). |
@@ -93,7 +100,7 @@ Merging is separate from `.txt` generation and only feeds combined outputs.
    - extra spaces before ` : ` (several lines in chapters II and IV)
    - `lacrima, -ae. f.` (chapter VII)
    - `vās, vāsis n.` (chapter XXX)
-   - chapter V's header says version 1.0 though it is revised
+   - header lines change: `# Version 1.5` becomes `# Schema version ...`, and the citation lines follow the order in `citations`
 4. **Unrevised chapters (V and XIX–XXXV):** either finish revising them in `.txt` first, then import them, or import them with `needs_review: true` and revise the YAML directly.
 
 Facts this relies on: in all 18 revised files, every entry's chapter field matches the file's chapter, so `unit` is stored once per file.
@@ -102,3 +109,5 @@ Facts this relies on: in all 18 revised files, every entry's chapter field match
 - YAML or TOML for the data files.
 - Where generated `.txt` files live (committed next to the data, or built on demand).
 - Whether to link entries to an outside dictionary (`ref`) from the start.
+- Whether citations should become structured (author, title, ISBN, role) instead of printed strings. Generating the `.txt` would then need a fixed formatting rule for each field.
+- A shared vocabulary of tags across sources (e.g. `theme:weather`), or free-form tags per source.

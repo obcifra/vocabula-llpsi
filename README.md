@@ -3,11 +3,11 @@ Illa sunt vocabula quae in libris Latinis reperiuntur.
 Discipulus vocabula exerceat ut scientiam linguae Latinae melioret.
 Discipulus utatur schedis vel tabulis ut vocabula discat.
 
-## Sources
-Each vocabulary source has its own folder under `vocabula/`, with a `README.md` that sets out its conventions.
+## Fontes
+Cuique fonti vocabulorum sua plica est in `vocabula/`, cum documento `README.md` quod regulas eius exponit.
 
-| Folder | Source |
+| Plica | Fons |
 |---|---|
-| [`vocabula/llpsi`](vocabula/llpsi/README.md) | "Lingua Latina per Se Illustrata" by Hans H. Ørberg, Capitula I–XXXV |
+| [`vocabula/llpsi`](vocabula/llpsi/README.md) | "Lingua Latina per Se Illustrata" auctore Hans H. Ørberg, Capitula I–XXXV |
 
-To add a source, make a new folder (e.g. `vocabula/wheelock`), add its lists and a `README.md`, and list it in the table above.
+Ut fontem novum addas, plicam novam fac (exempli gratia `vocabula/wheelock`), indices vocabulorum et `README.md` adde, et eam in tabula supra scribe.
