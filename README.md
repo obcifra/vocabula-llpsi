@@ -56,3 +56,16 @@ Grammatical terms the chapter introduces (e.g. `dēpōnēns`, `participium`) are
 4. Fix typos and missing macrons. Clarify or add English meanings where useful.
 5. Do not leave old-format lines in the file: every entry line must end with a chapter field.
 6. Update the "revised so far" range in this README.
+
+### Checking a list
+`tools/vocab_check.py` checks a list against these conventions. `--fix` adds the BOM and CRLF line endings
+and fixes spacing around ` : ` (it never changes words). `--dupes vocabula` lists headwords that already
+appear in another chapter's list.
+```
+python tools/vocab_check.py --fix --dupes vocabula vocabula/llpsi_19.txt
+```
+
+### Importing a list from a scan
+Attach a photo or PDF of a vocabulary list to a Claude Code prompt in this repository, e.g.
+"Import this scan as chapter XIX". The `import-vocab-scan` skill (`.claude/skills/import-vocab-scan/`)
+transcribes it, converts it to the format above, runs the checker, and reports uncertain readings.
