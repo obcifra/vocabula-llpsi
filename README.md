@@ -8,7 +8,7 @@ Emitte "Lingua Latina per Se Illustrata" auctore Hans H. Ørberg.
 ## Conventions for word lists
 Each chapter has its own list in `vocabula/llpsi_NN.txt`, where `NN` is the two-digit chapter number.
 The lists were first made by Paul Denisowski (version 1.0). They are being revised one chapter at a time
-into the format below (version 1.5). Chapters I–XVII have been revised so far
+into the format below (version 1.5). Chapters I–XVIII have been revised so far
 (chapter V is revised, but its header still reads version 1.0).
 
 ### File format
